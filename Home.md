@@ -37,3 +37,13 @@ Examples
 - [Host](4.3-Host)
 - [CPU](4.4-CPU)
 
+Requirements
+------------
+
+Available firmware information gathered using Firith:
+
+- [Firith](https://github.com/lateralblast/firith)
+
+Available firmware information files created using Firith:
+
+- [Firmware](5.-Firmware)
