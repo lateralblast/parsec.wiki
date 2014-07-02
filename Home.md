@@ -36,14 +36,15 @@ Examples
 - [IO](4.2-IO)
 - [Host](4.3-Host)
 - [CPU](4.4-CPU)
+- [LDoms](4.5-LDoms)
 
 Requirements
 ------------
 
-Available firmware information gathered using Firith:
+Available firmware information gathered using oort:
 
-- [Firith](https://github.com/lateralblast/firith)
+- [oort](https://github.com/lateralblast/oort)
 
-Available firmware information files created using Firith:
+Available firmware information files created using oort:
 
 - [Firmware](5.-Firmware)
